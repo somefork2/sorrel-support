@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorrel — Food Scanner · Support</title>
+<meta name="description" content="Help for Sorrel, the barcode food scanner with a score you can check line by line.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body><main>
+<header><img src="icon.png" alt=""><div><h1>Sorrel</h1><div class="muted">Food scanner with a score you can check · Support</div></div></header>
+<nav><a href="#faq">Questions</a><a href="#contact">Contact</a><a href="privacy.html">Privacy Policy</a></nav>
+
+<p>Scan the barcode on a food package and Sorrel shows a score out of 100 — and, like a receipt, every line it is made of: nutrition, processing and additives. It also checks the product against your own filters (vegan, gluten, milk, palm oil and more), shows allergens and suggests better-scoring products from the same shelf.</p>
+
+<div class="receipt">
+<div><span>Nutrition (grade B)</span><span>38 / 50</span></div>
+<div><span>Processing (NOVA 3)</span><span>12 / 25</span></div>
+<div><span>Additives (1)</span><span>24 / 25</span></div>
+<div class="total"><span>TOTAL</span><span>74</span></div>
+</div>
+
+<h2 id="faq">Questions</h2>
+
+<details open><summary>How is the score worked out?</summary>
+<p>It is a sum you can check:</p>
+<ul>
+<li><strong>Nutrition, up to 50</strong> — from the nutrition grade A–E, which Sorrel computes on your phone from the product's nutrition table with the public Nutri-Score 2023 formula.</li>
+<li><strong>Processing, up to 25</strong> — from the product's NOVA group: 1 gives 25, 2 gives 20, 3 gives 12, 4 (ultra-processed) gives 3.</li>
+<li><strong>Additives, up to 25</strong> — start at 25; take off 8 for each additive for which the European Food Safety Authority (EFSA) found a high risk that some people exceed the acceptable daily intake, 4 for a moderate risk, and 1 for any other additive.</li>
+</ul>
+<p>If processing or additives are unknown, the known parts are scaled to 100 and the receipt says so. Without a nutrition table there is no score. Bands: 80–100 excellent, 60–79 good, 40–59 fair, 20–39 poor, under 20 very poor. No brand can pay to change a score.</p>
+</details>
+
+<details><summary>Where does the product data come from?</summary>
+<p>From <a href="https://world.openfoodfacts.org">Open Food Facts</a>, a free, collaborative database of food products filled in by volunteers around the world. © Open Food Facts contributors; the database is available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>, product photos under Creative Commons BY-SA. Additive verdicts come from EFSA evaluations as published in Open Food Facts. Sorrel is not made by Open Food Facts.</p>
+</details>
+
+<details><summary>A product is not found, or its data is wrong</summary>
+<p>Open Food Facts is written by volunteers, so some products are missing or incomplete. Sorrel shows a link to add the product or to fix it on Open Food Facts; with a few photos everyone who scans it after you will see it. Always trust the package itself over any app.</p>
+</details>
+
+<details><summary>Is the score medical or dietary advice?</summary>
+<p>No. The score compares a product with others. It is not medical or dietary advice and says nothing about how much of a food is right for you. If you have an allergy, always read the package: allergen data in the database can be incomplete.</p>
+</details>
+
+<details><summary>Why is the grade different from the one on the package or on Open Food Facts?</summary>
+<p>Sorrel computes the grade itself from the nutrition table. When data or the product category differ, the grade can differ too; the product page shows both when that happens.</p>
+</details>
+
+<details><summary>What is free and what is Sorrel Plus?</summary>
+<p>Always free: unlimited scans, the score and its receipt, the nutrition grade, processing, additives and allergens, one filter, one list and your recent history. Sorrel Plus adds better choices from the same shelf, all filters at once, unlimited lists and full history. Plus is a yearly subscription (with a 7-day free trial for new subscribers), a monthly subscription, or a one-time lifetime purchase.</p>
+</details>
+
+<details><summary>How do I cancel or restore Sorrel Plus?</summary>
+<p>Subscriptions are managed by Apple: open Settings on your iPhone → your name → Subscriptions → Sorrel, or tap <em>Manage subscription</em> in Sorrel's Settings. Cancel at least 24 hours before the period ends to avoid renewal. On a new device, tap <em>Restore purchases</em> in Sorrel's Settings. Refunds are requested from Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+</details>
+
+<details><summary>Do I need an account? Where is my history kept?</summary>
+<p>No account. Your history, lists and filters are stored only on your device. Products you scanned before still open without internet.</p>
+</details>
+
+<h2 id="contact">Contact</h2>
+<p>Questions, ideas or a bug? Open an issue at <a href="https://github.com/somefork2/sorrel-support/issues">github.com/somefork2/sorrel-support/issues</a>. Please don't include personal information.</p>
+
+<footer>Product data © Open Food Facts contributors, ODbL. · <a href="privacy.html">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple standard EULA)</a></footer>
+</main></body></html>
